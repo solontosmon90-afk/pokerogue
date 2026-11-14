@@ -234,7 +234,7 @@ const ECHO_ENDING =
 
 /** The true ending, when you win after enough loops. Both characters are adults in the epilogue. */
 const TRUE_ENDING =
-  "You did it. The loop is really over, isn't it?$I remember all of it. Every reset, every goodbye.$Every time you fell, I watched you get back up.$I counted every single one. Not once did you quit.$I don't want to forget this. I don't want to forget you.$Years later, I'm still counting.$Not loops. Mornings. Every morning with you.$I asked you the question I'd held onto for a hundred loops.$You said yes. I think every version of you would have.$We were married that spring, with every trainer we ever fought cheering us on.$And the loop never came back.$Thank you for never giving up on us.";
+  "You did it. The loop is really over, isn't it?$I remember all of it. Every reset, every goodbye.$Every time you fell, I watched you get back up.$I counted every single one. Not once did you quit.$I don't want to forget this. I don't want to forget you.$Years later, I'm still counting.$Not loops. Mornings. Every morning with you.$I asked you the question I'd held onto for a hundred loops.$You said yes. I think every version of you would have.$We were married that spring, with every trainer we ever fought cheering us on.$And the loop never came back.$Thank you for never giving up on us. I love you...";
 
 /** The ending dialogue to show after a Classic win, or `null` when Story Mode is off. */
 export function getStoryEnding(): string | null {
